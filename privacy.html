@@ -18,11 +18,12 @@
 <nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
 
 <h1>Privacy Policy</h1>
-<p class="muted">Star Frames Uploader · Last updated: 3 December 2026</p>
+<p class="muted">Star Frames Uploader · Last updated: 4 December 2026</p>
 
 <p>Star Frames Uploader ("the app") is a private desktop tool operated by Star Frames.
 It runs only on the owner's own computer and is used to publish videos that
-Star Frames has produced to the Star Frames YouTube channel. It is not offered to the public and
+Star Frames has produced to the Star Frames YouTube channel, and to the Star Frames Instagram
+account and Facebook Page. It is not offered to the public and
 has no other users.</p>
 
 <h2>Use of YouTube API Services</h2>
@@ -62,13 +63,37 @@ or analytics, and it is not sold.</p>
 
 <h2>Sharing</h2>
 <p>The app does not share any information with anyone. Data is exchanged only between the
-owner's computer and Google's YouTube API.</p>
+owner's computer and Google's YouTube API, and between the owner's computer and Meta's Graph API.</p>
 
 <h2>Retention and deletion</h2>
 <p>Local data is kept only as long as the owner uses the app and can be deleted at any time by
 deleting the app's folder. Access can be revoked at any time on the Google security settings page:
 <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.
 After revocation the app can no longer access the YouTube account.</p>
+
+<h2 id="meta">Instagram and Facebook (Meta Platform)</h2>
+<p>The app also uses the <strong>Meta Graph API</strong> through a private Meta app owned by Star Frames
+("Star Frames Publisher") to post the owner's own videos as Reels to the Star Frames Instagram account
+and the Star Frames Facebook Page. Use of these services is subject to the
+<a href="https://developers.facebook.com/terms">Meta Platform Terms</a> and the
+<a href="https://www.facebook.com/privacy/policy">Meta Privacy Policy</a>.</p>
+<p>When the Page admin signs in with Facebook, the app requests these permissions:
+<code>pages_show_list</code>, <code>pages_read_engagement</code>, <code>pages_manage_posts</code>,
+<code>business_management</code> (to find the Star Frames Page and post to it), and
+<code>instagram_basic</code>, <code>instagram_content_publish</code> (to find the linked Instagram account
+and publish Reels to it).</p>
+<p>The app reads only: the Page's name and ID, the linked Instagram account's username and ID, the
+Instagram publishing limit, and the status and link of posts it has published itself. It does not read
+messages, comments, followers, insights, or any information about other people. The Page access token
+is stored only in a local file on the owner's computer, and the information is used for no other
+purpose than publishing and recording those posts.</p>
+
+<h2 id="data-deletion">Data deletion (Meta)</h2>
+<p>The app keeps no data on any server. To delete everything the app holds from Meta, delete the file
+<code>config/secrets/meta.yaml</code> and the local post records in the app's folder, and remove the
+"Star Frames Publisher" app in Facebook: Settings &amp; privacy &rarr; Settings &rarr; Business integrations
+&rarr; Remove. After removal the app can no longer access the Page or the Instagram account. For help, email
+<strong>starframes4u@gmail.com</strong>.</p>
 
 <h2>Google API Services User Data Policy</h2>
 <p>The app's use and transfer of information received from Google APIs adheres to the
